@@ -5,6 +5,10 @@ Differentiable single-lens light curves and astrometric shifts in JAX,
 with finite sources, limb darkening, and annual parallax.
 Requires Python 3.12+, JAX 0.11.2+, and float64.
 
+For binary- and triple-lens microlensing (2L1S and 3L1S),
+see `microJAX <https://shotamiyazaki94.github.io/microjax/>`_,
+a complementary JAX package for differentiable microlensing modeling.
+
 .. code-block:: python
 
    import jax

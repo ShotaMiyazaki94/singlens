@@ -6,6 +6,10 @@ Differentiable single-lens microlensing in JAX: static and annual-parallax light
 curves, astrometric centroid shifts, finite sources, limb darkening, and
 gradient-based inference.
 
+For binary- and triple-lens microlensing (2L1S and 3L1S),
+see [microJAX](https://github.com/ShotaMiyazaki94/microjax),
+a complementary JAX package for differentiable microlensing modeling.
+
 ```bash
 python -m pip install singlens
 ```
